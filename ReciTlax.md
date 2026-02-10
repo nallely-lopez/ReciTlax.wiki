@@ -480,34 +480,44 @@ graph TD
 graph LR
     Admin((Administrador<br/>Municipal))
     
-    subgraph "Autenticación y Monitoreo"
+    subgraph AutenticacionMonitoreo[Autenticación y Monitoreo]
         AM1[RF-023: Autenticarse<br/>en dashboard]
         AM2[RF-024: Visualizar<br/>métricas en tiempo real]
         AM3[RF-025: Generar<br/>reporte semanal]
     end
     
-    subgraph "Gestión de Usuarios"
+    subgraph GestionUsuarios[Gestión de Usuarios]
         GU1[RF-026: Gestionar<br/>usuarios ciudadanos]
         GU2[RF-027: Gestionar<br/>usuarios recolectores]
         GU3[RF-028: Gestionar<br/>comercios aliados]
     end
     
-    subgraph "Configuración y Control"
+    subgraph ConfiguracionControl[Configuración y Control]
         CC1[RF-029: Configurar<br/>parámetros del sistema]
         CC2[RF-030: Resolver<br/>apelaciones]
         CC3[RF-032: Gestionar<br/>presupuesto recompensas]
     end
     
-    subgraph Auditoría
+    subgraph AuditoriaBlockchain[Auditoría]
         AU1[RF-031: Auditar<br/>transacciones blockchain]
     end
     
-    Admin --> "Autenticación y Monitoreo"
-    Admin --> "Gestión de Usuarios"
-    Admin --> "Configuración y Control"
-    Admin --> Auditoría
+    Admin --> AutenticacionMonitoreo
+    Admin --> GestionUsuarios
+    Admin --> ConfiguracionControl
+    Admin --> AuditoriaBlockchain
     
     style Admin fill:#6A1B9A,stroke:#4A148C,stroke-width:3px,color:#fff
+    style AM1 fill:#E3F2FD,stroke:#1976D2,stroke-width:2px
+    style AM2 fill:#E3F2FD,stroke:#1976D2,stroke-width:2px
+    style AM3 fill:#E3F2FD,stroke:#1976D2,stroke-width:2px
+    style GU1 fill:#FFF3E0,stroke:#F57C00,stroke-width:2px
+    style GU2 fill:#FFF3E0,stroke:#F57C00,stroke-width:2px
+    style GU3 fill:#FFF3E0,stroke:#F57C00,stroke-width:2px
+    style CC1 fill:#F3E5F5,stroke:#6A1B9A,stroke-width:2px
+    style CC2 fill:#F3E5F5,stroke:#6A1B9A,stroke-width:2px
+    style CC3 fill:#F3E5F5,stroke:#6A1B9A,stroke-width:2px
+    style AU1 fill:#E8F5E9,stroke:#388E3C,stroke-width:2px
 ```
 
 **Diagrama 4: Módulo Punto de Acopio**
